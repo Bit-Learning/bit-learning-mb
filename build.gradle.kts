@@ -4,7 +4,7 @@ plugins {
   alias(libs.plugins.jetbrains.kotlin.android) apply false
   alias(libs.plugins.compose.compiler) apply false
   id("com.google.dagger.hilt.android") version "2.61" apply false
-  id("com.google.devtools.ksp") version "2.3.15" apply false
+  id("com.google.devtools.ksp") version "2.3.16" apply false
   id("com.diffplug.spotless") version "8.12.0"
 }
 
